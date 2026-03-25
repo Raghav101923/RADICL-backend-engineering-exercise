@@ -1,0 +1,2 @@
+{"@timestamp":"2026-03-25T14:42:04.517Z","event.type":"start","event.category":"process","event.outcome":"success","message":"A new process has been created.","source.ip":"192.168.1.10","user.name":"DC01$","host.name":"dc01.contoso.local","log.level":"info"}
+{"@timestamp":"2025-12-05T10:40:15.000Z","event.type":"allowed","event.category":"network","event.outcome":"success","message":"Connection allowed","source.ip":"192.168.1.100","user.name":"jdoe","host.name":"192.168.1.1","log.level":"info"}
